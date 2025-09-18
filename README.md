@@ -34,7 +34,7 @@ AI chat app with professional code formatting.
 
 ## Tech
 
-HTML, CSS, JavaScript, Monaco Editor, Google Gemini API
+HTML, CSS, JavaScript, PHP, Monaco Editor, Google Gemini API
 
 ---
 
