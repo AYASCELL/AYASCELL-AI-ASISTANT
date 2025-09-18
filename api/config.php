@@ -14,7 +14,7 @@ if (!defined('API_ACCESS')) {
 // API Configuration - Google Gemini
 define('GEMINI_API_URL', 'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent');
 define('GEMINI_MODEL', 'gemini-1.5-flash-latest');
-define('GEMINI_API_KEY', 'AIzaSyAuUd_xvu6cw1g1bVe94g60By93Z8GLQrY');
+define('GEMINI_API_KEY', 'API_KEY');
 define('API_TIMEOUT', 60);
 define('API_CONNECT_TIMEOUT', 10);
 
@@ -70,3 +70,4 @@ $supportedFileTypes = [
 // Maximum file size (in bytes) - 10MB
 define('MAX_FILE_SIZE', 10 * 1024 * 1024);
 ?>
+
