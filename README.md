@@ -38,4 +38,4 @@ HTML, CSS, JavaScript, Monaco Editor, Google Gemini API
 
 ---
 
-Made by **AYASCELL** • Give it a ⭐
+Developer: AYASCELL
