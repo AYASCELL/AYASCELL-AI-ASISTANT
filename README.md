@@ -63,8 +63,8 @@ AI chat app with professional code formatting.
 
 1. **Clone or download the project**
    ```bash
-   git clone <repository-url>
-   cd deepspek-ai-assistant
+   git clone <https://github.com/AYASCELL/AYASCELL-AI-ASISTANT.git>
+   cd AYASCELL-AI-ASISTANT
    ```
 
 2. **Configure API settings**
