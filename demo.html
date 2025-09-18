@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepSpek AI Assistant - Demo</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #1a1f2e 0%, #161b28 100%);
+            color: #ffffff;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            background: linear-gradient(135deg, #D4AF37 0%, #F4E4A6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 30px;
+        }
+        
+        .demo-section {
+            background: linear-gradient(145deg, #1e2330 0%, #252b3a 100%);
+            border: 1px solid #2a3441;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+        }
+        
+        .demo-section h2 {
+            color: #D4AF37;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .demo-section h2::before {
+            content: '';
+            width: 20px;
+            height: 20px;
+            background: linear-gradient(135deg, #D4AF37 0%, #F4E4A6 100%);
+            transform: rotate(45deg);
+            border-radius: 3px;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .feature-card {
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .feature-card h3 {
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .feature-card p {
+            color: #b8c5d1;
+            font-size: 14px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #D4AF37 0%, #F4E4A6 100%);
+            color: #0f1419;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+            transition: all 0.3s ease;
+            margin: 20px auto;
+            display: block;
+            text-align: center;
+            max-width: 200px;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(212, 175, 55, 0.4);
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+        
+        .tech-badge {
+            background: rgba(212, 175, 55, 0.2);
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        
+        .screenshot-placeholder {
+            background: linear-gradient(45deg, #2a3441 0%, #3d4757 100%);
+            border: 2px dashed rgba(212, 175, 55, 0.3);
+            border-radius: 8px;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8892a0;
+            font-style: italic;
+            margin: 20px 0;
+        }
+        
+        .setup-steps {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .setup-steps li {
+            background: rgba(212, 175, 55, 0.1);
+            border-left: 4px solid #D4AF37;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .setup-steps li strong {
+            color: #D4AF37;
+        }
+        
+        code {
+            background: #0f1419;
+            color: #D4AF37;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Monaco', 'Consolas', monospace;
+        }
+        
+        pre {
+            background: #0f1419;
+            color: #ffffff;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            border: 1px solid #2a3441;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .demo-section {
+                padding: 20px;
+            }
+            
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 DeepSpek AI Assistant Demo</h1>
+        
+        <div class="demo-section">
+            <h2>Welcome to Your AI Assistant</h2>
+            <p>This is a comprehensive AI chat interface built specifically for DeepSpek API integration. Experience modern design, advanced features, and seamless AI interactions.</p>
+            
+            <div class="screenshot-placeholder">
+                Screenshot/Preview of the AI Assistant Interface
+            </div>
+            
+            <a href="index.html" class="cta-button">🚀 Launch AI Assistant</a>
+        </div>
+        
+        <div class="demo-section">
+            <h2>Key Features</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>💬 Smart Conversations</h3>
+                    <p>Real-time chat with AI, message history, and conversation management</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎨 Modern Design</h3>
+                    <p>Beautiful dark theme with gold accents matching your brand</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📱 Responsive</h3>
+                    <p>Works perfectly on desktop, tablet, and mobile devices</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🔧 Customizable</h3>
+                    <p>Adjustable AI parameters, themes, and user preferences</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📁 File Support</h3>
+                    <p>Upload and discuss documents, images, and text files</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎤 Voice Input</h3>
+                    <p>Speech-to-text functionality for hands-free interaction</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🛡️ Secure</h3>
+                    <p>Rate limiting, input validation, and secure API handling</p>
+                </div>
+                <div class="feature-card">
+                    <h3>⚡ Fast</h3>
+                    <p>Optimized performance with loading indicators and smooth animations</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="demo-section">
+            <h2>Technology Stack</h2>
+            <p>Built with modern web technologies for optimal performance and compatibility:</p>
+            <div class="tech-stack">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">JavaScript ES6+</span>
+                <span class="tech-badge">PHP 7.4+</span>
+                <span class="tech-badge">DeepSpek API</span>
+                <span class="tech-badge">Web Speech API</span>
+                <span class="tech-badge">Local Storage</span>
+                <span class="tech-badge">Responsive Design</span>
+                <span class="tech-badge">CORS</span>
+                <span class="tech-badge">Rate Limiting</span>
+            </div>
+        </div>
+        
+        <div class="demo-section">
+            <h2>Quick Setup</h2>
+            <ol class="setup-steps">
+                <li><strong>Start Server:</strong> Run <code>php -S localhost:8000</code> in the project directory</li>
+                <li><strong>Open Browser:</strong> Navigate to <code>http://localhost:8000</code></li>
+                <li><strong>Configure API:</strong> Click Settings and enter your DeepSpek API key</li>
+                <li><strong>Start Chatting:</strong> Begin your conversation with the AI assistant</li>
+            </ol>
+        </div>
+        
+        <div class="demo-section">
+            <h2>Example API Configuration</h2>
+            <p>Update the API endpoint in <code>api/deepspek.php</code>:</p>
+            <pre><code>// Line 155 - Set your DeepSpek API endpoint
+$apiUrl = 'https://api.deepspek.com/v1/chat/completions';
+
+// Line 159 - Set your preferred model
+'model' => 'deepspek-default'</code></pre>
+        </div>
+        
+        <div class="demo-section">
+            <h2>Ready to Experience AI?</h2>
+            <p style="text-align: center; font-size: 18px; margin-bottom: 30px;">
+                Your professional AI assistant is ready to help with any task. From writing and coding to analysis and creativity.
+            </p>
+            <a href="index.html" class="cta-button">✨ Start Your AI Journey</a>
+        </div>
+    </div>
+    
+    <script>
+        // Add some interactive effects
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.feature-card');
+            
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                    this.style.boxShadow = '0 8px 25px rgba(212, 175, 55, 0.2)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                    this.style.boxShadow = 'none';
+                });
+            });
+            
+            // Add fade-in animation
+            const sections = document.querySelectorAll('.demo-section');
+            sections.forEach((section, index) => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'all 0.6s ease';
+                
+                setTimeout(() => {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+        });
+    </script>
+</body>
+</html>
